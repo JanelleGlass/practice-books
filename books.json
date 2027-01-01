@@ -1,1 +1,20 @@
-{ "books": [] }
+{
+  "books": [
+    {
+      "id": "my-scale-book",
+      "name": "My Scale Book",
+      "file": "my-scale-book.pdf",
+      "sha256": "cb088620d6042858fa1af8c87b3c83562dbb8fcfef3acf65c0ddafbebbc4b679",
+      "pages": 36,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "my-sight-reading",
+      "name": "My Sight Reading",
+      "file": "my-sight-reading.pdf",
+      "sha256": "be27492b1a18994ba8f54fe39f896099fdcb7e118c869f5281036b954e243146",
+      "pages": 14,
+      "updated": "2026-12-31"
+    }
+  ]
+}
